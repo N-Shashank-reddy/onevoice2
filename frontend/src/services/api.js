@@ -26,7 +26,8 @@ export const getServices = async (language) =>
 export const sendMessage = async (p) => (await req("/api/conversation/message", json(p))).json();
 export const transcribe = async (blob, language_hint) => {
   const fd = new FormData();
-  fd.append("audio", blob, "speech.webm");
+  const ext = (blob.type || "").includes("mp4") ? "m4a" : (blob.type || "").includes("aac") ? "aac" : "webm";
+  fd.append("audio", blob, `speech.${ext}`);
   fd.append("language_hint", language_hint);
   return (await req("/api/speech/transcribe", { method: "POST", body: fd })).json();
 };

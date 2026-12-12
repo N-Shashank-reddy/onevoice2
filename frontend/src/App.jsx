@@ -12,7 +12,7 @@ import TextComposer from "./components/TextComposer.jsx";
 import VoiceButton from "./components/VoiceButton.jsx";
 import { browserRecognitionSupported, useVoiceInput } from "./hooks/useVoiceInput.js";
 import * as api from "./services/api.js";
-import { speak, stopSpeaking } from "./services/speak.js";
+import { speak, stopSpeaking, unlockAudio } from "./services/speak.js";
 
 const READY = ["DEMO_PAYMENT", "PAYMENT_HANDOFF"];
 const LANG_KEY = "onevoice.language";
@@ -39,6 +39,14 @@ export default function App() {
   const sheet = useRef(null);
   const langRef = useRef(lang);
   langRef.current = lang;
+
+  useEffect(() => {
+    // first tap anywhere primes audio for mobile browsers (typed messages and chips included)
+    const prime = () => unlockAudio();
+    document.addEventListener("click", prime, { once: true, capture: true });
+    document.addEventListener("touchend", prime, { once: true, capture: true });
+    return () => { document.removeEventListener("click", prime, true); document.removeEventListener("touchend", prime, true); };
+  }, []);
 
   useEffect(() => {
     api.getHealth().then(setHealth).catch(() => setNotice({ kind: "error", text: "Cannot reach the OneVoice server. Start the backend, then reload." }));
@@ -137,6 +145,7 @@ export default function App() {
   const phase = voice.listening ? "listening" : busy ? "processing" : speaking ? "speaking" : "idle";
 
   const onMic = () => {
+    unlockAudio(); // must run inside the tap so mobile browsers allow the spoken reply
     if (phase === "listening") return voice.stop();
     if (phase === "speaking") { stopSpeaking(); setSpeaking(false); return; }
     if (phase === "idle") {

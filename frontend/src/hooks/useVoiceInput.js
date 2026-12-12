@@ -113,10 +113,7 @@ export function useVoiceInput({ onAudio, onText, mode, language }) {
       rec.current = r;
       setListening(true);
       setInterim("");
-      // a separate stream just for the level meter (SpeechRecognition does not expose one)
-      navigator.mediaDevices?.getUserMedia?.({ audio: true })
-        .then((stream) => { if (rec.current) { meterStream.current = stream; startMeter(stream); } else stream.getTracks().forEach((t) => t.stop()); })
-        .catch(() => {});
+      // NOTE: no second getUserMedia stream here - on Android/iOS it steals the mic from SpeechRecognition.
       timer.current = setTimeout(() => { try { r.stop(); } catch { /* already stopped */ } }, MAX_MS);
     } catch {
       setError("Couldn't start speech recognition. Please type instead.");
@@ -130,7 +127,8 @@ export function useVoiceInput({ onAudio, onText, mode, language }) {
     }
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const r = new MediaRecorder(stream);
+      const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/aac"].find((m) => MediaRecorder.isTypeSupported?.(m));
+      const r = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
       chunks.current = [];
       cancelled.current = false;
       r.ondataavailable = (e) => e.data.size && chunks.current.push(e.data);
