@@ -1,0 +1,56 @@
+{
+  "notice": "Sample/demo mobile recharge packs for an Indian demo. Operator names are real and the pack shapes follow the usual Indian prepaid pattern (unlimited calls + per-day data + 100 SMS/day), but these prices and benefits are illustrative sample values and are NOT live operator tariffs. Check the operator's own app before you recharge for real.",
+  "operators": [
+    {"id": "jio", "name": {"en": "Jio", "te": "జియో", "kn": "ಜಿಯೋ"}},
+    {"id": "airtel", "name": {"en": "Airtel", "te": "ఎయిర్‌టెల్", "kn": "ಏರ್‌ಟೆಲ್"}},
+    {"id": "vi", "name": {"en": "Vi", "te": "వీఐ", "kn": "ವಿಐ"}},
+    {"id": "bsnl", "name": {"en": "BSNL", "te": "బీఎస్ఎన్ఎల్", "kn": "ಬಿಎಸ್ಎನ್ಎಲ್"}}
+  ],
+  "circles": [
+    {"id": "ap-ts", "name": {"en": "Andhra Pradesh & Telangana", "te": "ఆంధ్రప్రదేశ్ – తెలంగాణ", "kn": "ಆಂಧ್ರಪ್ರದೇಶ – ತೆಲಂಗಾಣ"}},
+    {"id": "karnataka", "name": {"en": "Karnataka", "te": "కర్ణాటక", "kn": "ಕರ್ನಾಟಕ"}}
+  ],
+  "benefit_labels": {
+    "calls": {"en": "Unlimited calls to any network", "te": "ఏ నెట్‌వర్క్‌కైనా అన్‌లిమిటెడ్ కాల్స్", "kn": "ಯಾವುದೇ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಅನ್‌ಲಿಮಿಟೆಡ್ ಕಾಲ್ಸ್"},
+    "sms100": {"en": "100 SMS a day", "te": "రోజుకు 100 ఎస్ఎంఎస్", "kn": "ದಿನಕ್ಕೆ 100 ಎಸ್ಎಂಎಸ್"},
+    "jiohotstar": {"en": "JioHotstar mobile", "te": "జియోహాట్‌స్టార్ మొబైల్", "kn": "ಜಿಯೋಹಾಟ್‌ಸ್ಟಾರ್ ಮೊಬೈಲ್"},
+    "jiotv": {"en": "JioTV + JioCinema", "te": "జియోటీవీ, జియోసినిమా", "kn": "ಜಿಯೋಟಿವಿ, ಜಿಯೋಸಿನಿಮಾ"},
+    "xstream": {"en": "Airtel Xstream Play", "te": "ఎయిర్‌టెల్ ఎక్స్‌స్ట్రీమ్ ప్లే", "kn": "ಏರ್‌ಟೆಲ್ ಎಕ್ಸ್‌ಸ್ಟ್ರೀಮ್ ಪ್ಲೇ"},
+    "apollo": {"en": "Apollo 24|7 Circle", "te": "అపోలో 24|7 సర్కిల్", "kn": "ಅಪೊಲೊ 24|7 ಸರ್ಕಲ್"},
+    "vi_movies": {"en": "Vi Movies & TV", "te": "వీఐ మూవీస్ అండ్ టీవీ", "kn": "ವಿಐ ಮೂವೀಸ್ ಮತ್ತು ಟಿವಿ"},
+    "night_data": {"en": "Free data from midnight to 6 AM", "te": "అర్ధరాత్రి నుంచి ఉదయం 6 వరకు ఫ్రీ డేటా", "kn": "ಮಧ್ಯರಾತ್ರಿಯಿಂದ ಬೆಳಿಗ್ಗೆ 6 ರವರೆಗೆ ಉಚಿತ ಡೇಟಾ"},
+    "weekend_data": {"en": "Extra weekend data", "te": "వారాంతంలో అదనపు డేటా", "kn": "ವಾರಾಂತ್ಯದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಡೇಟಾ"},
+    "rollover": {"en": "Unused data rolls over", "te": "మిగిలిన డేటా తర్వాతి రోజుకి వస్తుంది", "kn": "ಉಳಿದ ಡೇಟಾ ಮರುದಿನಕ್ಕೆ ಬರುತ್ತದೆ"},
+    "cheapest": {"en": "Lowest-cost operator in this demo", "te": "ఈ డెమోలో అతి తక్కువ ఖర్చు ఆపరేటర్", "kn": "ಈ ಡೆಮೊದಲ್ಲಿ ಅತಿ ಕಡಿಮೆ ವೆಚ್ಚದ ಆಪರೇಟರ್"}
+  },
+  "plans": [
+    {"id": "JI299", "operator": "jio", "circles": ["ap-ts", "karnataka"], "price": 299, "validity_days": 28, "data_per_day_gb": 1.5, "total_data_gb": 42, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "jiotv"], "tags": ["calls", "entry"]},
+    {"id": "JI349", "operator": "jio", "circles": ["ap-ts", "karnataka"], "price": 349, "validity_days": 28, "data_per_day_gb": 2.0, "total_data_gb": 56, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "jiotv", "jiohotstar"], "tags": ["data", "ott"]},
+    {"id": "JI449", "operator": "jio", "circles": ["ap-ts", "karnataka"], "price": 449, "validity_days": 28, "data_per_day_gb": 2.5, "total_data_gb": 70, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "jiotv", "jiohotstar"], "tags": ["data", "ott"]},
+    {"id": "JI579", "operator": "jio", "circles": ["ap-ts", "karnataka"], "price": 579, "validity_days": 56, "data_per_day_gb": 1.5, "total_data_gb": 84, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "jiotv"], "tags": ["calls", "long"]},
+    {"id": "JI899", "operator": "jio", "circles": ["ap-ts", "karnataka"], "price": 899, "validity_days": 84, "data_per_day_gb": 2.0, "total_data_gb": 168, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "jiotv", "jiohotstar"], "tags": ["data", "ott", "long"]},
+    {"id": "JI1899", "operator": "jio", "circles": ["ap-ts", "karnataka"], "price": 1899, "validity_days": 336, "data_per_day_gb": null, "total_data_gb": 24, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "jiotv"], "tags": ["calls", "year"]},
+    {"id": "JI3599", "operator": "jio", "circles": ["ap-ts", "karnataka"], "price": 3599, "validity_days": 365, "data_per_day_gb": 2.5, "total_data_gb": 912, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "jiotv", "jiohotstar"], "tags": ["data", "ott", "year"]},
+
+    {"id": "AI299", "operator": "airtel", "circles": ["ap-ts", "karnataka"], "price": 299, "validity_days": 28, "data_per_day_gb": 1.0, "total_data_gb": 28, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "xstream", "apollo"], "tags": ["calls", "entry"]},
+    {"id": "AI349", "operator": "airtel", "circles": ["ap-ts", "karnataka"], "price": 349, "validity_days": 28, "data_per_day_gb": 2.0, "total_data_gb": 56, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "xstream", "apollo"], "tags": ["data"]},
+    {"id": "AI409", "operator": "airtel", "circles": ["ap-ts", "karnataka"], "price": 409, "validity_days": 28, "data_per_day_gb": 2.5, "total_data_gb": 70, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "xstream", "apollo", "night_data"], "tags": ["data", "ott"]},
+    {"id": "AI579", "operator": "airtel", "circles": ["ap-ts", "karnataka"], "price": 579, "validity_days": 56, "data_per_day_gb": 1.5, "total_data_gb": 84, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "xstream"], "tags": ["calls", "long"]},
+    {"id": "AI859", "operator": "airtel", "circles": ["ap-ts", "karnataka"], "price": 859, "validity_days": 84, "data_per_day_gb": 2.0, "total_data_gb": 168, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "xstream", "apollo"], "tags": ["data", "long"]},
+    {"id": "AI1999", "operator": "airtel", "circles": ["ap-ts", "karnataka"], "price": 1999, "validity_days": 365, "data_per_day_gb": null, "total_data_gb": 24, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "xstream"], "tags": ["calls", "year"]},
+    {"id": "AI3599", "operator": "airtel", "circles": ["ap-ts", "karnataka"], "price": 3599, "validity_days": 365, "data_per_day_gb": 2.0, "total_data_gb": 730, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "xstream", "apollo"], "tags": ["data", "ott", "year"]},
+
+    {"id": "VI299", "operator": "vi", "circles": ["ap-ts", "karnataka"], "price": 299, "validity_days": 28, "data_per_day_gb": 1.0, "total_data_gb": 28, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "night_data"], "tags": ["calls", "entry"]},
+    {"id": "VI349", "operator": "vi", "circles": ["ap-ts", "karnataka"], "price": 349, "validity_days": 28, "data_per_day_gb": 1.5, "total_data_gb": 42, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "night_data", "rollover"], "tags": ["data"]},
+    {"id": "VI459", "operator": "vi", "circles": ["ap-ts", "karnataka"], "price": 459, "validity_days": 28, "data_per_day_gb": 2.0, "total_data_gb": 56, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "night_data", "weekend_data", "vi_movies"], "tags": ["data", "ott"]},
+    {"id": "VI579", "operator": "vi", "circles": ["ap-ts", "karnataka"], "price": 579, "validity_days": 56, "data_per_day_gb": 1.5, "total_data_gb": 84, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "rollover"], "tags": ["calls", "long"]},
+    {"id": "VI859", "operator": "vi", "circles": ["ap-ts", "karnataka"], "price": 859, "validity_days": 84, "data_per_day_gb": 1.5, "total_data_gb": 126, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "night_data", "vi_movies"], "tags": ["data", "long"]},
+    {"id": "VI1849", "operator": "vi", "circles": ["ap-ts", "karnataka"], "price": 1849, "validity_days": 365, "data_per_day_gb": null, "total_data_gb": 24, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100"], "tags": ["calls", "year"]},
+
+    {"id": "BS199", "operator": "bsnl", "circles": ["ap-ts", "karnataka"], "price": 199, "validity_days": 30, "data_per_day_gb": 2.0, "total_data_gb": 60, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "cheapest"], "tags": ["data", "entry"]},
+    {"id": "BS249", "operator": "bsnl", "circles": ["ap-ts", "karnataka"], "price": 249, "validity_days": 30, "data_per_day_gb": 3.0, "total_data_gb": 90, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "cheapest", "night_data"], "tags": ["data"]},
+    {"id": "BS439", "operator": "bsnl", "circles": ["ap-ts", "karnataka"], "price": 439, "validity_days": 60, "data_per_day_gb": 2.0, "total_data_gb": 120, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "cheapest"], "tags": ["data", "long"]},
+    {"id": "BS797", "operator": "bsnl", "circles": ["ap-ts", "karnataka"], "price": 797, "validity_days": 90, "data_per_day_gb": 2.0, "total_data_gb": 180, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "cheapest"], "tags": ["data", "long"]},
+    {"id": "BS1999", "operator": "bsnl", "circles": ["ap-ts", "karnataka"], "price": 1999, "validity_days": 365, "data_per_day_gb": 2.0, "total_data_gb": 730, "unlimited_calls": true, "sms_per_day": 100, "benefits": ["calls", "sms100", "cheapest"], "tags": ["data", "year"]}
+  ]
+}

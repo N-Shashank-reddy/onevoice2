@@ -1,0 +1,11 @@
+# Render Blueprint: one web service, built from Dockerfile.render. No secrets are set here on purpose.
+services:
+  - type: web
+    name: onevoice
+    runtime: docker
+    dockerfilePath: ./Dockerfile.render
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PAYMENT_MODE
+        value: demo

@@ -1,0 +1,298 @@
+[
+ {
+  "id": "SD250",
+  "provider": "Sun Direct",
+  "name": "Demo Telugu Value Pack",
+  "amount": 250,
+  "validity_days": 30,
+  "months": 1,
+  "region": "telugu",
+  "hd": false,
+  "description": "Sample demo plan",
+  "channels": [
+   {
+    "en": "Gemini TV",
+    "te": "జెమిని టీవీ"
+   },
+   {
+    "en": "ETV Telugu",
+    "te": "ఈటీవీ"
+   },
+   {
+    "en": "Star Maa",
+    "te": "స్టార్ మా"
+   },
+   {
+    "en": "Zee Telugu",
+    "te": "జీ తెలుగు"
+   },
+   {
+    "en": "Gemini Movies",
+    "te": "జెమిని మూవీస్"
+   },
+   {
+    "en": "Gemini Music",
+    "te": "జెమిని మ్యూజిక్"
+   }
+  ]
+ },
+ {
+  "id": "SD299",
+  "provider": "Sun Direct",
+  "name": "Demo Telugu Family HD Pack",
+  "amount": 299,
+  "validity_days": 30,
+  "months": 1,
+  "region": "telugu",
+  "hd": true,
+  "description": "Sample demo plan",
+  "channels": [
+   {
+    "en": "Gemini HD",
+    "te": "జెమిని హెచ్ డి"
+   },
+   {
+    "en": "Star Maa HD",
+    "te": "స్టార్ మా హెచ్ డి"
+   },
+   {
+    "en": "Zee Telugu HD",
+    "te": "జీ తెలుగు హెచ్ డి"
+   },
+   {
+    "en": "ETV HD",
+    "te": "ఈటీవీ హెచ్ డి"
+   },
+   {
+    "en": "Gemini Movies",
+    "te": "జెమిని మూవీస్"
+   },
+   {
+    "en": "Gemini Music",
+    "te": "జెమిని మ్యూజిక్"
+   }
+  ]
+ },
+ {
+  "id": "SD699",
+  "provider": "Sun Direct",
+  "name": "Demo Telugu Value Pack - 3 months",
+  "amount": 699,
+  "validity_days": 90,
+  "months": 3,
+  "region": "telugu",
+  "hd": false,
+  "description": "Sample demo plan",
+  "channels": [
+   {
+    "en": "Gemini TV",
+    "te": "జెమిని టీవీ"
+   },
+   {
+    "en": "ETV Telugu",
+    "te": "ఈటీవీ"
+   },
+   {
+    "en": "Star Maa",
+    "te": "స్టార్ మా"
+   },
+   {
+    "en": "Zee Telugu",
+    "te": "జీ తెలుగు"
+   },
+   {
+    "en": "Gemini Movies",
+    "te": "జెమిని మూవీస్"
+   },
+   {
+    "en": "Gemini Music",
+    "te": "జెమిని మ్యూజిక్"
+   }
+  ]
+ },
+ {
+  "id": "SD849",
+  "provider": "Sun Direct",
+  "name": "Demo Telugu Family HD Pack - 3 months",
+  "amount": 849,
+  "validity_days": 90,
+  "months": 3,
+  "region": "telugu",
+  "hd": true,
+  "description": "Sample demo plan",
+  "channels": [
+   {
+    "en": "Gemini HD",
+    "te": "జెమిని హెచ్ డి"
+   },
+   {
+    "en": "Star Maa HD",
+    "te": "స్టార్ మా హెచ్ డి"
+   },
+   {
+    "en": "Zee Telugu HD",
+    "te": "జీ తెలుగు హెచ్ డి"
+   },
+   {
+    "en": "ETV HD",
+    "te": "ఈటీవీ హెచ్ డి"
+   },
+   {
+    "en": "Gemini Movies",
+    "te": "జెమిని మూవీస్"
+   },
+   {
+    "en": "Gemini Music",
+    "te": "జెమిని మ్యూజిక్"
+   }
+  ]
+ },
+ {
+  "id": "SDK275",
+  "provider": "Sun Direct",
+  "name": "Demo Kannada Value Pack",
+  "amount": 275,
+  "validity_days": 30,
+  "months": 1,
+  "region": "kannada",
+  "hd": false,
+  "description": "Sample demo plan",
+  "channels": [
+   {
+    "en": "Udaya TV",
+    "kn": "ಉದಯ ಟಿವಿ"
+   },
+   {
+    "en": "Colors Kannada",
+    "kn": "ಕಲರ್ಸ್ ಕನ್ನಡ"
+   },
+   {
+    "en": "Zee Kannada",
+    "kn": "ಜೀ ಕನ್ನಡ"
+   },
+   {
+    "en": "Star Suvarna",
+    "kn": "ಸ್ಟಾರ್ ಸುವರ್ಣ"
+   },
+   {
+    "en": "Udaya Movies",
+    "kn": "ಉದಯ ಮೂವೀಸ್"
+   },
+   {
+    "en": "Udaya Music",
+    "kn": "ಉದಯ ಮ್ಯೂಸಿಕ್"
+   }
+  ]
+ },
+ {
+  "id": "SDK329",
+  "provider": "Sun Direct",
+  "name": "Demo Kannada Family HD Pack",
+  "amount": 329,
+  "validity_days": 30,
+  "months": 1,
+  "region": "kannada",
+  "hd": true,
+  "description": "Sample demo plan",
+  "channels": [
+   {
+    "en": "Colors Kannada HD",
+    "kn": "ಕಲರ್ಸ್ ಕನ್ನಡ ಹೆಚ್ ಡಿ"
+   },
+   {
+    "en": "Zee Kannada HD",
+    "kn": "ಜೀ ಕನ್ನಡ ಹೆಚ್ ಡಿ"
+   },
+   {
+    "en": "Star Suvarna HD",
+    "kn": "ಸ್ಟಾರ್ ಸುವರ್ಣ ಹೆಚ್ ಡಿ"
+   },
+   {
+    "en": "Udaya TV HD",
+    "kn": "ಉದಯ ಟಿವಿ ಹೆಚ್ ಡಿ"
+   },
+   {
+    "en": "Udaya Movies",
+    "kn": "ಉದಯ ಮೂವೀಸ್"
+   },
+   {
+    "en": "Udaya Music",
+    "kn": "ಉದಯ ಮ್ಯೂಸಿಕ್"
+   }
+  ]
+ },
+ {
+  "id": "SDK779",
+  "provider": "Sun Direct",
+  "name": "Demo Kannada Value Pack - 3 months",
+  "amount": 779,
+  "validity_days": 90,
+  "months": 3,
+  "region": "kannada",
+  "hd": false,
+  "description": "Sample demo plan",
+  "channels": [
+   {
+    "en": "Udaya TV",
+    "kn": "ಉದಯ ಟಿವಿ"
+   },
+   {
+    "en": "Colors Kannada",
+    "kn": "ಕಲರ್ಸ್ ಕನ್ನಡ"
+   },
+   {
+    "en": "Zee Kannada",
+    "kn": "ಜೀ ಕನ್ನಡ"
+   },
+   {
+    "en": "Star Suvarna",
+    "kn": "ಸ್ಟಾರ್ ಸುವರ್ಣ"
+   },
+   {
+    "en": "Udaya Movies",
+    "kn": "ಉದಯ ಮೂವೀಸ್"
+   },
+   {
+    "en": "Udaya Music",
+    "kn": "ಉದಯ ಮ್ಯೂಸಿಕ್"
+   }
+  ]
+ },
+ {
+  "id": "SDK929",
+  "provider": "Sun Direct",
+  "name": "Demo Kannada Family HD Pack - 3 months",
+  "amount": 929,
+  "validity_days": 90,
+  "months": 3,
+  "region": "kannada",
+  "hd": true,
+  "description": "Sample demo plan",
+  "channels": [
+   {
+    "en": "Colors Kannada HD",
+    "kn": "ಕಲರ್ಸ್ ಕನ್ನಡ ಹೆಚ್ ಡಿ"
+   },
+   {
+    "en": "Zee Kannada HD",
+    "kn": "ಜೀ ಕನ್ನಡ ಹೆಚ್ ಡಿ"
+   },
+   {
+    "en": "Star Suvarna HD",
+    "kn": "ಸ್ಟಾರ್ ಸುವರ್ಣ ಹೆಚ್ ಡಿ"
+   },
+   {
+    "en": "Udaya TV HD",
+    "kn": "ಉದಯ ಟಿವಿ ಹೆಚ್ ಡಿ"
+   },
+   {
+    "en": "Udaya Movies",
+    "kn": "ಉದಯ ಮೂವೀಸ್"
+   },
+   {
+    "en": "Udaya Music",
+    "kn": "ಉದಯ ಮ್ಯೂಸಿಕ್"
+   }
+  ]
+ }
+]

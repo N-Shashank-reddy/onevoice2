@@ -1,0 +1,18 @@
+# Single-container build for hosting on Render (frontend + backend in one service).
+# Local development and the official start command still use docker-compose.yml (two containers).
+FROM node:20-alpine AS web
+WORKDIR /app
+COPY frontend/package.json ./
+RUN npm install
+COPY frontend/ .
+RUN npm run build
+
+FROM python:3.12-slim
+WORKDIR /srv
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 STATIC_DIR=/srv/static
+COPY backend/requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY backend/app ./app
+COPY --from=web /app/dist /srv/static
+# Render supplies $PORT; fall back to 8000 so the image also runs locally.
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]

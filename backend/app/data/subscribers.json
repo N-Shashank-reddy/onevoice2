@@ -1,0 +1,4 @@
+[
+  {"ref": "SD-DEMO-1001", "name": "Demo Subscriber A", "provider": "Sun Direct", "is_default_demo": true, "note": "Fictional demo account"},
+  {"ref": "SD-DEMO-1002", "name": "Demo Subscriber B", "provider": "Sun Direct", "is_default_demo": false, "note": "Fictional demo account"}
+]
